@@ -292,14 +292,11 @@ def main():
             cv2.putText(frame, f"FPS: {fps:.1f}", (30, 210),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.8, (255, 255, 0), 2)
 
-            cv2.imshow("Drowsiness Detector", frame)
-            if cv2.waitKey(1) & 0xFF == ord('q'):
-                break
 
     set_leds()
     alarm(False)
     cap.release()
-    cv2.destroyAllWindows()
+
 
 
 if __name__ == "__main__":
