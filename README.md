@@ -6,9 +6,9 @@ A standalone real-time driver drowsiness detection system built on Raspberry Pi 
 
 The system continuously monitors the driver's face and eye closure state in real time and classifies the driver's condition into three alert levels:
 
-* **Normal State (Green LED):** The driver is alert and eyes are open within the normal threshold.
-* **Fatigue / Drowsy Warning (Yellow LED):** Early signs of fatigue or repeated eye closure are detected.
-* **Asleep Alert (Red LED + Buzzer):** The eyes remain closed continuously beyond a defined time threshold, triggering the red warning LED and audible alarm.
+* Normal State (Green LED): The driver is alert and eyes are open within the normal threshold.
+* Fatigue / Drowsy Warning (Yellow LED): Early signs of fatigue or repeated eye closure are detected.
+* Asleep Alert (Red LED + Buzzer): The eyes remain closed continuously beyond a defined time threshold, triggering the red warning LED and audible alarm.
 
 ## Hardware Components
 
@@ -27,11 +27,11 @@ The Driver Drowsiness Alert system is designed to be modular and adaptable for f
 * Additional Sensors & AI Features: Future iterations can incorporate yawning detection, head-pose tracking, or infrared camera support for low-light conditions, alongside configurable thresholds in settings.json.
 
 ## Project Documentation & Links
-* Active Members : [Active Team Members](active_team.md)
-* Contributors & Support: [Contributors & Support](team/contributors_support.md)
-* Supervision: [Supervising Professors & Teaching Assistants](team/supervision.md)
-* Presentation: [Project Presentation](presentation/)
-* Media: [Project Photos & Media](media/)
+* Active Members : [Active Team Members](team/active_team.md)
+* Contributors & Support: [Contributors & Support](team/Contributors_Support.md)
+* Supervision: [Supervising Professors & Teaching Assistants](team/Supervision.md)
+* Presentation: [Project Presentation](Presentation/Driver_presentation.pptx)
+* Media: [Project Photos & Media](media/Media.jpeg)
 
 ## Repository Files
 
