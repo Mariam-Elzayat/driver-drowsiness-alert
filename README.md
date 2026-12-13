@@ -1,39 +1,45 @@
 # Driver Drowsiness Alert
 
-## Overview
-We plan to build a standalone educational device that uses a camera and computer vision to monitor a driver's eyes. The aim is to provide visual and audible warnings when the eyes remain closed for a sustained period.
+A standalone real-time driver drowsiness detection system built on Raspberry Pi 5 (4 GB) using a USB camera, computer vision (OpenCV and MediaPipe), and visual and audible warnings via LEDs and a buzzer.
 
-## Project Idea
-The camera will capture the face and eye region. The software will estimate whether the eyes are open or closed and track the duration of eye closure. The device will use this information to select an alert level.
+## Project Overview
 
-## Planned Features
-- Camera-based eye monitoring.
-- Eye-closure detection using computer vision.
-- Measurement of continuous eye-closure duration.
-- Green light for the normal state.
-- Yellow light for an initial warning.
-- Red light and an audible alarm for a higher alert level.
-- Standalone operation without a laptop in the final demonstration.
+The system continuously monitors the driver's face and eye closure state in real time and classifies the driver's condition into three alert levels:
 
-## Planned Components
-The component list is preliminary and may change.
-- Raspberry Pi 5 (4 GB) as the main processing unit.
-- USB camera to capture the driver's face.
-- 3 LEDs (green, yellow, red) with LED holders and suitable resistors.
-- Active buzzer (5V) for the audible alarm.
-- Raspberry Pi 5 power supply, microSD card, and cooling fan.
-- Perfboard and wiring for connections.
-- Custom enclosure for the final device.
+* **Normal State (Green LED):** The driver is alert and eyes are open within the normal threshold.
+* **Fatigue / Drowsy Warning (Yellow LED):** Early signs of fatigue or repeated eye closure are detected.
+* **Asleep Alert (Red LED + Buzzer):** The eyes remain closed continuously beyond a defined time threshold, triggering the red warning LED and audible alarm.
 
-## Current Progress
-The project is in the planning and design stage. No implementation code has been uploaded yet. Component selection and implementation details are still being developed. Alert thresholds will be defined and tested during implementation.
+## Hardware Components
 
-## Next Steps
-1. Finalize the hardware and software choices.
-2. Develop and test the eye-closure detection software.
-3. Integrate the camera, indicator lights, and buzzer.
-4. Assemble the device in its enclosure.
-5. Test the complete device and document the results and limitations.
+* Raspberry Pi 5 (4 GB) with Active Cooler and microSD card
+* USB Camera for real-time driver face and eye monitoring
+* 3 LEDs (Green, Yellow, Red) with current-limiting resistors
+* Active Buzzer for audible drowsiness alerts
+* Breadboard and Jumper Wires for circuit connections
 
-## Safety and Limitations
-This is a student demonstration project, not a certified vehicle safety device. It cannot guarantee that drowsiness will be detected and must not be relied on for safe driving. Testing should take place in a controlled environment, not while driving on public roads.
+## Scalability & Future Enhancements
+
+The Driver Drowsiness Alert system is designed to be modular and adaptable for future upgrades and real-world integration beyond the current prototype:
+
+* Vehicle Braking & Control Integration: Future versions can explore interfacing the alert output with vehicle control or braking systems (such as speed reduction or automated braking assistance in controlled or simulated environments) when severe drowsiness is detected.
+* Mobile Application Connectivity: The system can be extended to connect with a companion mobile application to send real-time alerts, log drowsiness events, and notify emergency contacts or fleet supervisors.
+* Additional Sensors & AI Features: Future iterations can incorporate yawning detection, head-pose tracking, or infrared camera support for low-light conditions, alongside configurable thresholds in settings.json.
+
+## Project Documentation & Links
+
+* Active Team: [Active Team Members](team/active_team.md)
+* Contributors & Support: [Contributors & Support](team/contributors_support.md)
+* Supervision: [Supervising Professors & Teaching Assistants](team/supervision.md)
+* Presentation: [Project Presentation](presentation/)
+* Media: [Project Photos & Media](media/)
+
+## Repository Files
+
+* drowsiness_detector_leds.py — Main Python script for eye-state detection and GPIO control
+* face_landmarker.task — MediaPipe facial landmark detection model
+* settings.json — Configurable thresholds and timing settings
+
+## Disclaimer
+
+This is a student academic demonstration project intended for testing and evaluation in a controlled environment and is not a certified vehicle safety system.
