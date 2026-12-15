@@ -12,18 +12,31 @@ The system continuously monitors the driver's face and eye closure state in real
 
 ## Hardware Components
 
-* Raspberry Pi 5 (4 GB) with Active Cooler and microSD card
+* Raspberry Pi 5 (4 GB) with Power Supply, Active Cooler, and microSD card
 * USB Camera for real-time driver face and eye monitoring
 * 3 LEDs (Green, Yellow, Red) with current-limiting resistors
 * Active Buzzer for audible drowsiness alerts
 * Breadboard and Jumper Wires for circuit connections
 
+## Estimated Project Cost
+
+* **Total Estimated Cost:** 14,863 EGP
+* **Cost Breakdown:**
+  * Raspberry Pi 5 (4 GB): 11,500 EGP
+  * Power Supply: 1,300 EGP
+  * microSD Card: 750 EGP
+  * USB Camera: 650 EGP
+  * Active Cooler: 600 EGP
+  * Breadboard & Jumper Wires: 50 EGP
+  * Active Buzzer: 10 EGP
+  * 3 LEDs (Green, Yellow, Red): 3 EGP
+
 ## Scalability & Future Enhancements
 
 The Driver Drowsiness Alert system is designed to be modular and adaptable for future upgrades and real-world integration beyond the current prototype:
 
-* Vehicle Braking & Control Integration: Future versions can explore interfacing the alert output with vehicle control or braking systems (such as speed reduction or automated braking assistance in controlled or simulated environments) when severe drowsiness is detected.
-* Mobile Application Connectivity: The system can be extended to connect with a companion mobile application to send real-time alerts, log drowsiness events, and notify emergency contacts or fleet supervisors.
+* Vehicle Braking & Control Integration: Future versions can explore interfacing alert signals with vehicle braking or speed-control systems (such as gradual deceleration or braking assistance in controlled or simulated environments) when severe drowsiness is detected.
+* Mobile Application Connectivity: The system can be extended to connect with a dedicated mobile application to send real-time drowsiness alerts, display driver status, log fatigue events, and notify emergency contacts or fleet supervisors.
 * Additional Sensors & AI Features: Future iterations can incorporate yawning detection, head-pose tracking, or infrared camera support for low-light conditions, alongside configurable thresholds in settings.json.
 
 ## Project Documentation & Links
