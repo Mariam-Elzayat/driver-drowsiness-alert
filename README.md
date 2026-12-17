@@ -40,7 +40,6 @@ The Driver Drowsiness Alert system is designed to be modular and adaptable for f
 * Additional Sensors & AI Features: Future iterations can incorporate yawning detection, head-pose tracking, or infrared camera support for low-light conditions, alongside configurable thresholds in settings.json.
 
 ## Project Documentation & Links
-* Active Members : [Active Team Members](team/active_team.md)
 * Contributors & Support: [Contributors & Support](team/Contributors_Support.md)
 * Supervision: [Supervising Professors & Teaching Assistants](team/Supervision.md)
 * Presentation: [Project Presentation](Presentation/Driver_presentation.pptx)
